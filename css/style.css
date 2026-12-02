@@ -540,3 +540,44 @@ h1{font-family:var(--serif);font-weight:500;font-size:clamp(3.2rem,7.2vw,6.8rem)
   .foot-top a,.foot-top span{padding:.2rem 0}
   .fab{bottom:calc(.9rem + env(safe-area-inset-bottom,0px))}
 }
+
+
+/* ===================== COURSES PAGE ===================== */
+@media(max-width:1180px){.links{gap:1.4rem}.links a{font-size:.7rem;letter-spacing:.13em}}
+.courses{padding:2rem 5vw 6rem;background:linear-gradient(180deg,var(--bg),#fff7f9)}
+.cr-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.6rem;max-width:1200px;margin:0 auto;align-items:start}
+.cr.hide{display:none}
+.course .card-img{aspect-ratio:4/3.1}
+.lvl{position:absolute;top:1rem;left:1rem;padding:.35rem .8rem;border-radius:99px;font-size:.62rem;letter-spacing:.16em;text-transform:uppercase;color:#fff;background:rgba(74,23,48,.45);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.35)}
+.course .meta{display:flex;flex-wrap:wrap;gap:.4rem;margin:1rem .6rem 0}
+.course .meta span{font-size:.68rem;letter-spacing:.08em;padding:.3rem .7rem;border-radius:99px;background:#fff0f4;border:1px solid rgba(214,69,111,.2);color:var(--hot)}
+.learn{list-style:none;margin:1rem .6rem 0}
+.learn li{position:relative;padding:.4rem 0 .4rem 1.4rem;font-size:.84rem;border-bottom:1px dashed rgba(214,69,111,.25);color:rgba(74,23,48,.85)}
+.learn li::before{content:"✦";position:absolute;left:0;top:.45rem;font-size:.7rem;color:var(--hot)}
+.fee{display:flex;justify-content:space-between;align-items:center;gap:1rem;margin:1.2rem .6rem 0}
+.fee small{display:block;font-size:.6rem;letter-spacing:.2em;text-transform:uppercase;color:rgba(74,23,48,.55)}
+.fee b{font-family:var(--serif);font-weight:500;font-size:1.7rem;color:var(--hot)}
+
+.why{padding:6rem 5vw;background:#ffeef2}
+.why-head{text-align:center;margin-bottom:3rem}
+.why-head .eyebrow{justify-content:center}.why-head .eyebrow::after{content:"";width:50px;height:1px;background:var(--hot)}
+.why-head h2{font-family:var(--serif);font-weight:500;font-size:clamp(2.6rem,5.5vw,4.4rem);line-height:1}
+.why-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;max-width:1200px;margin:0 auto}
+.why-item{background:#fff;border-radius:26px;padding:1.8rem 1.5rem;border:1px solid rgba(214,69,111,.12);box-shadow:0 24px 44px -30px rgba(214,69,111,.55)}
+.why-item i{font-style:italic;font-family:var(--serif);font-size:2.4rem;color:var(--hot);line-height:1}
+.why-item h4{font-family:var(--serif);font-weight:500;font-size:1.4rem;margin:.8rem 0 .5rem}
+.why-item p{font-size:.88rem;line-height:1.7;font-weight:300;color:rgba(74,23,48,.75)}
+
+.enroll{position:relative;overflow:hidden;padding:7rem 5vw;color:#fff;background:linear-gradient(160deg,#3b1228,#5c1c3d 60%,#7a2650)}
+.en-wrap{display:grid;grid-template-columns:1fr 1.1fr;gap:4rem;align-items:center;max-width:1200px;margin:0 auto}
+.enroll .eyebrow{color:#ffb3cb}.enroll .eyebrow::before{background:#ffb3cb}
+.en-text h2{font-family:var(--serif);font-weight:500;font-size:clamp(2.8rem,6vw,5rem);line-height:1}.en-text h2 em{color:#ffb3cb}
+.en-text .sub{margin-top:1.4rem;line-height:1.8;font-weight:300;color:rgba(255,255,255,.78);max-width:26rem}
+.en-text .meta{margin-top:2rem;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:#ffb3cb}
+.enroll .ct-form{color:var(--plum)}
+
+@media(max-width:1000px){.cr-grid{grid-template-columns:repeat(2,1fr)}.why-grid{grid-template-columns:repeat(2,1fr)}.en-wrap{grid-template-columns:1fr;gap:2.4rem}}
+@media(max-width:640px){.cr-grid,.why-grid{grid-template-columns:1fr}.courses{padding:1.2rem 5vw 4rem}.why{padding:4.5rem 5vw}.enroll{padding:4.5rem 5vw}.course .card-img{aspect-ratio:4/3}}
+
+/* level badge: sits at bottom-centre of the photo so the arch corner never clips it */
+.lvl{top:auto;bottom:1rem;left:50%;transform:translateX(-50%);white-space:nowrap}

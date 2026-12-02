@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Courses — ADAÉ The Beauty Atelier</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,500;0,600;1,300;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=6">
+</head>
+<body>
+  <canvas id="silk"></canvas>
+  <header class="nav solid" id="nav">
+    <a href="index.html" class="logo"><b>ADA<em>É</em></b><small>The Beauty Atelier</small></a>
+    <nav class="links" id="links">
+      <a href="index.html">Home</a>
+      <a href="index.html#services">Services</a>
+      <a href="index.html#looks">Looks</a>
+      <a href="courses.html" class="active">Courses</a><a href="artists.html">Artists</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <a href="index.html#book" class="pill sm magnetic"><span>Book Now</span></a>
+    <button class="burger" id="burger" aria-label="Menu"><i></i><i></i></button>
+  </header>
+
+  <section class="page-hero">
+    <p class="eyebrow rv">ADAÉ Academy</p>
+    <h1 class="rv">Learn the <em>Art</em></h1>
+    <p class="sub rv">Professional beauty courses taught by working artists. Start a career, or simply master a craft you love.</p>
+  </section>
+
+  <section class="courses">
+    <div class="filters rv"><button type="button" class="on" data-f="all">All Courses</button><button type="button" data-f="hair">Hair</button><button type="button" data-f="makeup">Makeup</button><button type="button" data-f="skin">Skin</button><button type="button" data-f="nails">Nails</button></div>
+    <div class="cr-grid">
+      <div class="cr rv" data-cat="makeup" style="--i:0">
+        <article class="card tilt course">
+          <div class="card-img"><img src="assets/img/course1.jpg" alt="Professional Makeup Artistry" onerror="this.remove()"><span class="ini">✦</span><span class="lvl">Beginner to Pro</span></div>
+          <h3>Professional Makeup Artistry</h3>
+          <p>Build a complete makeup career from skin prep to full glam.</p>
+          <div class="meta"><span>3 Months</span><span>Small batches</span><span>Certificate</span></div>
+          <ul class="learn"><li>Skin prep and colour theory</li><li>Party, HD and editorial looks</li><li>Portfolio shoot + certificate</li></ul>
+          <div class="fee"><div><small>Course fee</small><b>₹45,000</b></div><a href="#enroll" class="pill sm" data-course="Professional Makeup Artistry"><span>Enroll Now</span></a></div>
+          <span class="glare"></span>
+        </article>
+      </div>
+      <div class="cr rv" data-cat="makeup" style="--i:1">
+        <article class="card tilt course">
+          <div class="card-img"><img src="assets/img/course2.jpg" alt="Bridal Makeup Masterclass" onerror="this.remove()"><span class="ini">✦</span><span class="lvl">Advanced</span></div>
+          <h3>Bridal Makeup Masterclass</h3>
+          <p>Master long-wear bridal looks that photograph beautifully.</p>
+          <div class="meta"><span>2 Weeks</span><span>Small batches</span><span>Certificate</span></div>
+          <ul class="learn"><li>Traditional and modern bridal looks</li><li>Airbrush and HD techniques</li><li>Client handling for wedding days</li></ul>
+          <div class="fee"><div><small>Course fee</small><b>₹25,000</b></div><a href="#enroll" class="pill sm" data-course="Bridal Makeup Masterclass"><span>Enroll Now</span></a></div>
+          <span class="glare"></span>
+        </article>
+      </div>
+      <div class="cr rv" data-cat="hair" style="--i:2">
+        <article class="card tilt course">
+          <div class="card-img"><img src="assets/img/course3.jpg" alt="Hair Styling & Cutting" onerror="this.remove()"><span class="ini">✦</span><span class="lvl">Beginner to Pro</span></div>
+          <h3>Hair Styling &amp; Cutting</h3>
+          <p>From precision cuts to party styling, learn it on live models.</p>
+          <div class="meta"><span>3 Months</span><span>Small batches</span><span>Certificate</span></div>
+          <ul class="learn"><li>Haircut basics and advanced cuts</li><li>Blow-dry, curls and updos</li><li>Salon practice with real clients</li></ul>
+          <div class="fee"><div><small>Course fee</small><b>₹40,000</b></div><a href="#enroll" class="pill sm" data-course="Hair Styling &amp; Cutting"><span>Enroll Now</span></a></div>
+          <span class="glare"></span>
+        </article>
+      </div>
+      <div class="cr rv" data-cat="hair" style="--i:0">
+        <article class="card tilt course">
+          <div class="card-img"><img src="assets/img/course4.jpg" alt="Colour & Balayage Pro" onerror="this.remove()"><span class="ini">✦</span><span class="lvl">Advanced</span></div>
+          <h3>Colour &amp; Balayage Pro</h3>
+          <p>Understand colour science and create seamless, glossy shades.</p>
+          <div class="meta"><span>1 Month</span><span>Small batches</span><span>Certificate</span></div>
+          <ul class="learn"><li>Colour theory and formulation</li><li>Balayage, highlights and toning</li><li>Hair health and aftercare</li></ul>
+          <div class="fee"><div><small>Course fee</small><b>₹30,000</b></div><a href="#enroll" class="pill sm" data-course="Colour &amp; Balayage Pro"><span>Enroll Now</span></a></div>
+          <span class="glare"></span>
+        </article>
+      </div>
+      <div class="cr rv" data-cat="nails" style="--i:1">
+        <article class="card tilt course">
+          <div class="card-img"><img src="assets/img/course5.jpg" alt="Nail Art & Extensions" onerror="this.remove()"><span class="ini">✦</span><span class="lvl">Beginner</span></div>
+          <h3>Nail Art &amp; Extensions</h3>
+          <p>Gel, acrylics and detailed nail art, tiny canvas, big skill.</p>
+          <div class="meta"><span>1 Month</span><span>Small batches</span><span>Certificate</span></div>
+          <ul class="learn"><li>Gel polish and extensions</li><li>Nail art and chrome finishes</li><li>Hygiene and salon setup</li></ul>
+          <div class="fee"><div><small>Course fee</small><b>₹18,000</b></div><a href="#enroll" class="pill sm" data-course="Nail Art &amp; Extensions"><span>Enroll Now</span></a></div>
+          <span class="glare"></span>
+        </article>
+      </div>
+      <div class="cr rv" data-cat="skin" style="--i:2">
+        <article class="card tilt course">
+          <div class="card-img"><img src="assets/img/course6.jpg" alt="Skin & Facial Therapy" onerror="this.remove()"><span class="ini">✦</span><span class="lvl">Beginner</span></div>
+          <h3>Skin &amp; Facial Therapy</h3>
+          <p>Learn skin types, glow facials and treatments clients love.</p>
+          <div class="meta"><span>2 Months</span><span>Small batches</span><span>Certificate</span></div>
+          <ul class="learn"><li>Skin analysis and treatments</li><li>Facials, clean-ups and peels</li><li>Product knowledge and consultation</li></ul>
+          <div class="fee"><div><small>Course fee</small><b>₹28,000</b></div><a href="#enroll" class="pill sm" data-course="Skin &amp; Facial Therapy"><span>Enroll Now</span></a></div>
+          <span class="glare"></span>
+        </article>
+      </div>
+    </div>
+    <p class="note rv">* Fees shown are sample figures for this demo.</p>
+  </section>
+
+  <div class="swipe" aria-hidden="true"><svg viewBox="0 0 1440 80"><defs><linearGradient id="lpf" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#f9a8c0"/><stop offset="1" stop-color="#d6456f"/></linearGradient></defs><path class="lp" stroke="url(#lpf)" pathLength="1" d="M-20 44 C 160 6, 320 78, 520 40 S 880 6, 1060 42 S 1320 70, 1460 34"/><path class="lh" pathLength="1" transform="translate(0,-4)" d="M-20 44 C 160 6, 320 78, 520 40 S 880 6, 1060 42 S 1320 70, 1460 34"/></svg></div>
+
+  <section class="why">
+    <div class="why-head">
+      <p class="eyebrow rv">Why ADAÉ Academy</p>
+      <h2 class="rv">Learn by <em>Doing</em></h2>
+    </div>
+    <div class="why-grid"><div class="why-item rv" style="--i:0"><i>01</i><h4>Expert mentors</h4><p>Learn from working artists with 6 to 12 years of salon experience.</p></div><div class="why-item rv" style="--i:1"><i>02</i><h4>Live model practice</h4><p>Real clients and live models, not just theory and mannequins.</p></div><div class="why-item rv" style="--i:2"><i>03</i><h4>Certificate</h4><p>An ADAÉ Academy certificate once you complete your course.</p></div><div class="why-item rv" style="--i:3"><i>04</i><h4>Salon internship</h4><p>Top students get a chance to intern at the atelier.</p></div></div>
+  </section>
+
+  <div class="swipe" aria-hidden="true"><svg viewBox="0 0 1440 80"><defs><linearGradient id="lpg" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#f07ba0"/><stop offset="1" stop-color="#ffb3cb"/></linearGradient></defs><path class="lp" stroke="url(#lpg)" pathLength="1" d="M-20 44 C 160 6, 320 78, 520 40 S 880 6, 1060 42 S 1320 70, 1460 34"/><path class="lh" pathLength="1" transform="translate(0,-4)" d="M-20 44 C 160 6, 320 78, 520 40 S 880 6, 1060 42 S 1320 70, 1460 34"/></svg></div>
+
+  <section class="enroll" id="enroll">
+    <div class="en-wrap">
+      <div class="en-text">
+        <p class="eyebrow rv">Reserve your seat</p>
+        <h2 class="rv">Start your <em>Journey</em></h2>
+        <p class="sub rv">Tell us which course you’re interested in and our team will call you back with batch dates, fees and a free demo class.</p>
+        <p class="meta rv">✦ Free demo class &nbsp;·&nbsp; ✦ Instalments available &nbsp;·&nbsp; ✦ Weekend batches</p>
+      </div>
+      <div class="ct-form rv" id="enForm" style="--i:1">
+        <h3>Course enquiry</h3>
+        <div class="ct-fields">
+          <input type="text" id="enName" placeholder="Your name" autocomplete="off">
+          <input type="tel" id="enPhone" placeholder="Phone number" maxlength="10" inputmode="numeric" autocomplete="off">
+        </div>
+        <select id="enCourse">
+          <option value="">Choose a course</option><option>Professional Makeup Artistry</option><option>Bridal Makeup Masterclass</option><option>Hair Styling &amp; Cutting</option><option>Colour &amp; Balayage Pro</option><option>Nail Art &amp; Extensions</option><option>Skin &amp; Facial Therapy</option>
+        </select>
+        <select id="enBatch">
+          <option>Morning batch</option><option>Evening batch</option><option>Weekend batch</option>
+        </select>
+        <textarea id="enMsg" rows="3" placeholder="Anything you’d like to ask? (optional)"></textarea>
+        <button type="button" class="pill" id="enSend"><span>Request Callback</span></button>
+        <p class="ct-note" id="enNote">We’ll call you back within 24 hours.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="faq">
+    <h2 class="rv">Course <em>FAQ</em></h2>
+    <div class="faq-list">
+      <details class="rv"><summary>Do I need any experience?</summary><p>No. Beginner courses start from the basics. Advanced courses are for those who already know the fundamentals.</p></details>
+      <details class="rv"><summary>Will I get a certificate?</summary><p>Yes, every student who completes the course and attends the required sessions receives an ADAÉ Academy certificate.</p></details>
+      <details class="rv"><summary>Can I pay the fee in instalments?</summary><p>Yes, instalment options are available. Our team will explain them when they call you back.</p></details>
+      <details class="rv"><summary>Are the fees final?</summary><p>The fees shown here are sample figures for this demo. Final fees and batch dates are confirmed at enrolment.</p></details>
+    </div>
+  </section>
+
+  <footer class="foot">
+    <div class="foot-top">
+      <div class="foot-brand">
+        <a class="foot-logo" href="index.html">ADA<em>É</em></a>
+        <p class="fs">The Beauty Atelier</p>
+        <p>Where every strand, shade and glow is crafted like art.</p>
+      </div>
+      <div><h5>Explore</h5><a href="index.html#services">Services</a><a href="index.html#looks">Find Your Look</a><a href="courses.html">Courses</a><a href="artists.html">Artists</a><a href="gallery.html">Gallery</a><a href="contact.html">Contact</a></div>
+      <div><h5>Visit</h5><span>ADAÉ Atelier</span><span>Thane, Maharashtra</span><span>10 AM to 8 PM, daily</span></div>
+      <div><h5>Follow</h5><a href="#">Instagram</a><a href="#">Pinterest</a><a href="#">WhatsApp</a></div>
+    </div>
+    <div class="foot-big">ADAÉ</div>
+    <p class="foot-bot">© 2026 ADAÉ, The Beauty Atelier &nbsp;·&nbsp; Demo website</p>
+  </footer>
+
+  <script src="js/config.js?v=6"></script>
+  <script src="js/site.js?v=6"></script>
+  <script src="js/inner.js?v=6"></script>
+  <script src="js/courses.js?v=6"></script>
+</body>
+</html>
