@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact — ADAÉ The Beauty Atelier</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,500;0,600;1,300;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=5">
+</head>
+<body>
+  <canvas id="silk"></canvas>
+  <header class="nav solid" id="nav">
+    <a href="index.html" class="logo"><b>ADA<em>É</em></b><small>The Beauty Atelier</small></a>
+    <nav class="links" id="links">
+      <a href="index.html">Home</a>
+      <a href="index.html#services">Services</a>
+      <a href="index.html#looks">Looks</a>
+      <a href="artists.html">Artists</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="contact.html" class="active">Contact</a>
+    </nav>
+    <a href="index.html#book" class="pill sm magnetic"><span>Book Now</span></a>
+    <button class="burger" id="burger" aria-label="Menu"><i></i><i></i></button>
+  </header>
+
+  <section class="page-hero">
+    <p class="eyebrow rv">We’d love to hear from you</p>
+    <h1 class="rv">Say <em>Hello</em></h1>
+    <p class="sub rv">Questions, bridal enquiries or just want to talk hair? Our door (and inbox) is always open.</p>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="tm">
+    <p class="eyebrow rv">Loved by our clients</p>
+    <h2 class="rv">Kind <em>Words</em></h2>
+    <div class="tm-stage" id="tmStage">
+        <div class="tm-slide on"><div class="stars">★★★★★</div><blockquote>“I cried happy tears when I saw myself. The team made my wedding morning feel calm, fun and so beautiful.”</blockquote><cite>Priya S. &nbsp;·&nbsp; Bridal Makeup</cite></div>
+        <div class="tm-slide"><div class="stars">★★★★★</div><blockquote>“Best colour I have ever had. Aanya understood exactly what I wanted, and it still looks glossy after two months.”</blockquote><cite>Neha R. &nbsp;·&nbsp; Balayage</cite></div>
+        <div class="tm-slide"><div class="stars">★★★★★</div><blockquote>“My skin has never looked this fresh. The whole atelier feels like a little pink dream, I did not want to leave.”</blockquote><cite>Ananya M. &nbsp;·&nbsp; Hydra Glow Facial</cite></div>
+        <div class="tm-slide"><div class="stars">★★★★★</div><blockquote>“Meher’s nail art is unreal. Compliments everywhere I go, and the gel lasted three full weeks.”</blockquote><cite>Kavya T. &nbsp;·&nbsp; Nail Atelier</cite></div>
+    </div>
+    <div class="tm-dots" id="tmDots"><button type="button" aria-label="Review 1" class="on"></button><button type="button" aria-label="Review 2"></button><button type="button" aria-label="Review 3"></button><button type="button" aria-label="Review 4"></button></div>
+  </section>
+
+  <div class="swipe" aria-hidden="true"><svg viewBox="0 0 1440 80"><defs><linearGradient id="lpd" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#f07ba0"/><stop offset="1" stop-color="#ffb3cb"/></linearGradient></defs><path class="lp" stroke="url(#lpd)" pathLength="1" d="M-20 44 C 160 6, 320 78, 520 40 S 880 6, 1060 42 S 1320 70, 1460 34"/><path class="lh" pathLength="1" transform="translate(0,-4)" d="M-20 44 C 160 6, 320 78, 520 40 S 880 6, 1060 42 S 1320 70, 1460 34"/></svg></div>
+
+  <!-- Contact -->
+  <section class="ct">
+    <div class="ct-wrap">
+      <div class="ct-left">
+        <div class="ct-cards rv">
+          <div class="ct-card"><small>Visit</small><span>ADAÉ Atelier, Thane, Maharashtra</span></div>
+          <div class="ct-card"><small>Call</small><span>+91 98765 43210</span></div>
+          <div class="ct-card"><small>Email</small><span>hello@adae.in</span></div>
+          <div class="ct-card"><small>Hours</small><span>10 AM to 8 PM, daily</span></div>
+        </div>
+        <!-- Real map ke liye: is div ko Google Maps embed iframe se replace kar do -->
+        <div class="map rv"><div class="pin"><i>✦</i><span>ADAÉ Atelier</span></div></div>
+      </div>
+
+      <div class="ct-form rv" id="ctForm" style="--i:1">
+        <h3>Send us a message</h3>
+        <div class="ct-fields">
+          <input type="text" id="ctName" placeholder="Your name" autocomplete="off">
+          <input type="tel" id="ctPhone" placeholder="Phone number" maxlength="10" inputmode="numeric" autocomplete="off">
+        </div>
+        <select id="ctTopic">
+          <option>General enquiry</option><option>Bridal booking</option><option>Hair services</option><option>Makeup services</option><option>Feedback</option>
+        </select>
+        <textarea id="ctMsg" rows="5" placeholder="Tell us how we can help..."></textarea>
+        <button type="button" class="pill" id="ctSend"><span>Send Message</span></button>
+        <p class="ct-note" id="ctNote">This is a demo form, so nothing is actually sent.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="swipe" aria-hidden="true"><svg viewBox="0 0 1440 80"><defs><linearGradient id="lpe" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#f9a8c0"/><stop offset="1" stop-color="#d6456f"/></linearGradient></defs><path class="lp" stroke="url(#lpe)" pathLength="1" d="M-20 44 C 160 6, 320 78, 520 40 S 880 6, 1060 42 S 1320 70, 1460 34"/><path class="lh" pathLength="1" transform="translate(0,-4)" d="M-20 44 C 160 6, 320 78, 520 40 S 880 6, 1060 42 S 1320 70, 1460 34"/></svg></div>
+
+  <!-- FAQ -->
+  <section class="faq">
+    <h2 class="rv">Good to <em>Know</em></h2>
+    <div class="faq-list">
+      <details class="rv"><summary>Do I need to book in advance?</summary><p>Walk-ins are welcome when we have space, but we recommend booking, especially on weekends and for bridal appointments, which are best booked 2 weeks early.</p></details>
+      <details class="rv"><summary>How long does a balayage take?</summary><p>Usually 3 to 4 hours depending on hair length and starting colour. Your artist will confirm after a short consultation.</p></details>
+      <details class="rv"><summary>Do you offer bridal trials?</summary><p>Yes. A bridal trial lets us perfect your hair and makeup before the big day, so there are no surprises.</p></details>
+      <details class="rv"><summary>Which payment methods do you accept?</summary><p>UPI, all major cards and cash.</p></details>
+    </div>
+  </section>
+
+  <footer class="foot">
+    <div class="foot-top">
+      <div class="foot-brand">
+        <a class="foot-logo" href="index.html">ADA<em>É</em></a>
+        <p class="fs">The Beauty Atelier</p>
+        <p>Where every strand, shade and glow is crafted like art.</p>
+      </div>
+      <div><h5>Explore</h5><a href="index.html#services">Services</a><a href="index.html#looks">Find Your Look</a><a href="artists.html">Artists</a><a href="gallery.html">Gallery</a><a href="contact.html">Contact</a></div>
+      <div><h5>Visit</h5><span>ADAÉ Atelier</span><span>Thane, Maharashtra</span><span>10 AM to 8 PM, daily</span></div>
+      <div><h5>Follow</h5><a href="#">Instagram</a><a href="#">Pinterest</a><a href="#">WhatsApp</a></div>
+    </div>
+    <div class="foot-big">ADAÉ</div>
+    <p class="foot-bot">© 2026 ADAÉ, The Beauty Atelier &nbsp;·&nbsp; Demo website</p>
+  </footer>
+
+  <script src="js/config.js?v=5"></script>
+  <script src="js/site.js?v=5"></script>
+  <script src="js/inner.js?v=5"></script>
+  <script src="js/contact.js?v=5"></script>
+</body>
+</html>

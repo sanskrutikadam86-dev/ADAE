@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gallery — ADAÉ The Beauty Atelier</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,500;0,600;1,300;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=5">
+</head>
+<body>
+  <canvas id="silk"></canvas>
+  <header class="nav solid" id="nav">
+    <a href="index.html" class="logo"><b>ADA<em>É</em></b><small>The Beauty Atelier</small></a>
+    <nav class="links" id="links">
+      <a href="index.html">Home</a>
+      <a href="index.html#services">Services</a>
+      <a href="index.html#looks">Looks</a>
+      <a href="artists.html">Artists</a>
+      <a href="gallery.html" class="active">Gallery</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <a href="index.html#book" class="pill sm magnetic"><span>Book Now</span></a>
+    <button class="burger" id="burger" aria-label="Menu"><i></i><i></i></button>
+  </header>
+
+  <section class="page-hero">
+    <p class="eyebrow rv">Our portfolio</p>
+    <h1 class="rv">Our <em>Work</em></h1>
+    <p class="sub rv">A little glimpse of the looks we’ve created. Tap any frame to see it bigger.</p>
+  </section>
+
+  <section class="gallery">
+    <div class="filters rv"><button type="button" class="on" data-f="all">All</button><button type="button" data-f="hair">Hair</button><button type="button" data-f="makeup">Makeup</button><button type="button" data-f="skin">Skin</button><button type="button" data-f="nails">Nails</button><button type="button" data-f="bridal">Bridal</button><button type="button" data-f="reel">▶ Reels</button></div>
+    <div class="masonry" id="masonry">
+      <figure class="tile" data-cat="hair"><img src="assets/img/g1.jpg" alt="Honey Balayage" onerror="this.remove()"><span class="ph">✦</span><figcaption><small>Hair</small><b>Honey Balayage</b></figcaption></figure>
+      <figure class="tile reel" data-cat="hair reel"><video muted loop playsinline preload="none" poster="assets/img/reel1.jpg" data-src="assets/video/reel1.mp4"></video><span class="ph">✦</span><span class="badge"><i></i>Reel</span><figcaption><small>Hair · Reel</small><b>Hair Flip</b></figcaption></figure>
+      <figure class="tile" data-cat="makeup"><img src="assets/img/g2.jpg" alt="Soft Glam" onerror="this.remove()"><span class="ph">✦</span><figcaption><small>Makeup</small><b>Soft Glam</b></figcaption></figure>
+      <figure class="tile" data-cat="bridal"><img src="assets/img/g3.jpg" alt="Bridal Glow" onerror="this.remove()"><span class="ph">✦</span><figcaption><small>Bridal</small><b>Bridal Glow</b></figcaption></figure>
+      <figure class="tile reel" data-cat="makeup reel"><video muted loop playsinline preload="none" poster="assets/img/reel2.jpg" data-src="assets/video/reel2.mp4"></video><span class="ph">✦</span><span class="badge"><i></i>Reel</span><figcaption><small>Makeup · Reel</small><b>Makeup Glow</b></figcaption></figure>
+      <figure class="tile" data-cat="nails"><img src="assets/img/g4.jpg" alt="French Chrome" onerror="this.remove()"><span class="ph">✦</span><figcaption><small>Nails</small><b>French Chrome</b></figcaption></figure>
+      <figure class="tile" data-cat="skin"><img src="assets/img/g5.jpg" alt="Glass Skin Facial" onerror="this.remove()"><span class="ph">✦</span><figcaption><small>Skin</small><b>Glass Skin Facial</b></figcaption></figure>
+      <figure class="tile reel" data-cat="nails reel"><video muted loop playsinline preload="none" poster="assets/img/reel3.jpg" data-src="assets/video/reel3.mp4"></video><span class="ph">✦</span><span class="badge"><i></i>Reel</span><figcaption><small>Nails · Reel</small><b>Nail Art Reveal</b></figcaption></figure>
+      <figure class="tile" data-cat="hair"><img src="assets/img/g6.jpg" alt="Silky Waves" onerror="this.remove()"><span class="ph">✦</span><figcaption><small>Hair</small><b>Silky Waves</b></figcaption></figure>
+      <figure class="tile" data-cat="makeup"><img src="assets/img/g7.jpg" alt="Smoky Rose Eyes" onerror="this.remove()"><span class="ph">✦</span><figcaption><small>Makeup</small><b>Smoky Rose Eyes</b></figcaption></figure>
+      <figure class="tile reel" data-cat="bridal reel"><video muted loop playsinline preload="none" poster="assets/img/reel4.jpg" data-src="assets/video/reel4.mp4"></video><span class="ph">✦</span><span class="badge"><i></i>Reel</span><figcaption><small>Bridal · Reel</small><b>Bridal Reveal</b></figcaption></figure>
+      <figure class="tile" data-cat="bridal"><img src="assets/img/g8.jpg" alt="Bridal Updo" onerror="this.remove()"><span class="ph">✦</span><figcaption><small>Bridal</small><b>Bridal Updo</b></figcaption></figure>
+    </div>
+  </section>
+
+  <!-- Lightbox -->
+  <div class="lb" id="lb">
+    <button class="lb-x" id="lbX" aria-label="Close">✕</button>
+    <button class="lb-nav prev" id="lbP" aria-label="Previous">‹</button>
+    <div class="lb-stage" id="lbStage"></div>
+    <button class="lb-nav next" id="lbN" aria-label="Next">›</button>
+    <p class="lb-cap" id="lbCap"></p>
+  </div>
+
+  <footer class="foot">
+    <div class="foot-top">
+      <div class="foot-brand">
+        <a class="foot-logo" href="index.html">ADA<em>É</em></a>
+        <p class="fs">The Beauty Atelier</p>
+        <p>Where every strand, shade and glow is crafted like art.</p>
+      </div>
+      <div><h5>Explore</h5><a href="index.html#services">Services</a><a href="index.html#looks">Find Your Look</a><a href="artists.html">Artists</a><a href="gallery.html">Gallery</a><a href="contact.html">Contact</a></div>
+      <div><h5>Visit</h5><span>ADAÉ Atelier</span><span>Thane, Maharashtra</span><span>10 AM to 8 PM, daily</span></div>
+      <div><h5>Follow</h5><a href="#">Instagram</a><a href="#">Pinterest</a><a href="#">WhatsApp</a></div>
+    </div>
+    <div class="foot-big">ADAÉ</div>
+    <p class="foot-bot">© 2026 ADAÉ, The Beauty Atelier &nbsp;·&nbsp; Demo website</p>
+  </footer>
+
+  <script src="js/config.js?v=5"></script>
+  <script src="js/site.js?v=5"></script>
+  <script src="js/inner.js?v=5"></script>
+  <script src="js/gallery.js?v=5"></script>
+</body>
+</html>

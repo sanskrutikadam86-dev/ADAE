@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ADAÉ — The Beauty Atelier</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,500;0,600;1,300;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=5">
+</head>
+<body>
+
+  <!-- STEP 1.1 : Preloader -->
+  <div class="preloader" id="preloader">
+    <div class="pre-word"><span>A</span><span>D</span><span>A</span><span>É</span></div>
+    <p class="pre-sub">The Beauty Atelier</p>
+
+    <!-- Nail polish brush paints a stroke -->
+    <div class="pre-paint">
+      <svg class="swoosh" viewBox="0 0 520 90" aria-hidden="true">
+        <defs><linearGradient id="preGrad" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#f9a8c0"/><stop offset="1" stop-color="#d6456f"/></linearGradient></defs>
+        <path pathLength="1" d="M10 50 C 90 8, 170 92, 260 48 S 430 6, 500 46"/>
+      </svg>
+      <svg class="polish-brush" viewBox="0 0 64 20" aria-hidden="true">
+        <rect x="0" y="6" width="26" height="8" rx="4" fill="#4a1730"/>
+        <rect x="26" y="4.5" width="10" height="11" rx="1.5" fill="#f58aab"/>
+        <path d="M36 5C50 3.5 58 8 63 10C58 12 50 16.5 36 15Z" fill="#d6456f"/>
+      </svg>
+    </div>
+
+    <!-- What we do: icons light up one by one -->
+    <div class="pre-icons" id="preIcons">
+      <span style="--k:0"><svg viewBox="0 0 64 64"><use href="#i-scissors"/></svg></span>
+      <span style="--k:1"><svg viewBox="0 0 64 64"><use href="#i-comb"/></svg></span>
+      <span style="--k:2"><svg viewBox="0 0 64 64"><use href="#i-lipstick"/></svg></span>
+      <span style="--k:3"><svg viewBox="0 0 64 64"><use href="#i-mirror"/></svg></span>
+      <span style="--k:4"><svg viewBox="0 0 64 64"><use href="#i-polish"/></svg></span>
+    </div>
+    <p class="pre-label" id="preLabel"></p>
+    <div class="pre-line"></div>
+    <button type="button" class="pre-skip" id="preSkip">Skip</button>
+  </div>
+  <script>try{if(sessionStorage.getItem('adaeSeen'))document.getElementById('preloader').style.display='none'}catch(e){}</script>
+
+  <!-- Silk strands cursor effect -->
+  <canvas id="silk"></canvas>
+
+  <!-- STEP 1.2 : Navbar -->
+  <header class="nav" id="nav">
+    <a href="index.html" class="logo"><b>ADA<em>É</em></b><small>The Beauty Atelier</small></a>
+    <nav class="links" id="links">
+      <a href="index.html" class="active">Home</a>
+      <a href="index.html#services">Services</a>
+      <a href="index.html#looks">Looks</a>
+      <a href="artists.html">Artists</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <a href="index.html#book" class="pill sm magnetic"><span>Book Now</span></a>
+    <button class="burger" id="burger" aria-label="Menu"><i></i><i></i></button>
+  </header>
+
+  <!-- STEP 1.3 : Hero -->
+  <section class="hero" id="home">
+    <div class="grain"></div>
+    <div class="stars" id="stars"></div>
+
+    <div class="hero-text">
+      <p class="eyebrow reveal">Hair · Makeup · Skin · Bridal</p>
+      <h1>
+        <span class="line"><span>Your Beauty.</span></span>
+        <span class="line"><span><em>Your Moment.</em></span></span>
+      </h1>
+      <p class="typer reveal" aria-live="polite"><span id="typed"></span><i class="caret"></i></p>
+      <p class="lead reveal">Where every strand, every shade and every glow is crafted like art. Welcome to a salon that feels like a private atelier.</p>
+      <div class="cta reveal">
+        <a href="#book" class="pill magnetic"><span>Book Appointment</span></a>
+        <a href="#services" class="ghost">Explore Services <i>→</i></a>
+      </div>
+      <div class="stats reveal">
+        <div><b>12+</b><span>Years of artistry</span></div>
+        <div><b>40k</b><span>Happy faces</span></div>
+        <div><b>4.9★</b><span>Client love</span></div>
+      </div>
+    </div>
+
+    <div class="hero-art">
+      <div class="ring r1"></div><div class="ring r2"></div>
+      <!-- Apni model image yaha: assets/img/hero.jpg (transparent PNG ho to aur best) -->
+      <div class="arch">
+        <img src="assets/img/hero.jpg" alt="ADAÉ model" onerror="this.remove()">
+        <span class="mono">A</span>
+      </div>
+
+      <!-- Floating tools (parallax on mouse) -->
+      <svg class="float f1" data-d="30" viewBox="0 0 64 64"><use href="#i-scissors"/></svg>
+      <svg class="float f2" data-d="-40" viewBox="0 0 64 64"><use href="#i-perfume"/></svg>
+      <svg class="float f3" data-d="50" viewBox="0 0 64 64"><use href="#i-lipstick"/></svg>
+      <svg class="float f4" data-d="-25" viewBox="0 0 64 64"><use href="#i-comb"/></svg>
+      <svg class="float f5" data-d="35" viewBox="0 0 64 64"><use href="#i-mirror"/></svg>
+
+      <div class="glass-tag t1"><b>Balayage</b><span>from ₹4,500</span></div>
+      <div class="glass-tag t2"><b>Bridal Glow</b><span>book 2 weeks early</span></div>
+    </div>
+
+    <div class="scroll"><span></span>Scroll</div>
+  </section>
+
+  <!-- Marquee -->
+  <div class="marquee">
+    <div class="track">
+      <span>Haircut & Styling</span><i>✦</i><span>Hair Colour</span><i>✦</i><span>Bridal Makeup</span><i>✦</i>
+      <span>Facials & Skin</span><i>✦</i><span>Nail Atelier</span><i>✦</i><span>Keratin & Spa</span><i>✦</i>
+      <span>Haircut & Styling</span><i>✦</i><span>Hair Colour</span><i>✦</i><span>Bridal Makeup</span><i>✦</i>
+      <span>Facials & Skin</span><i>✦</i><span>Nail Atelier</span><i>✦</i><span>Keratin & Spa</span><i>✦</i>
+    </div>
+  </div>
+
+  <!-- STEP 2 : Services -->
+  <section class="services" id="services">
+    <div class="sv-head">
+      <p class="eyebrow rv">What we do</p>
+      <h2 class="rv">The <em>Services</em></h2>
+      <p class="sub rv">Four rooms, one promise: you leave feeling like the best version of yourself.</p>
+    </div>
+
+    <div class="sv-grid">
+      <div class="svc rv" style="--i:0">
+        <article class="card tilt">
+          <div class="card-img">
+            <img src="assets/img/hair.jpg" alt="Hair & Styling" onerror="this.remove()">
+            <svg viewBox="0 0 64 64"><use href="#i-scissors"/></svg>
+          </div>
+          <span class="num">01</span>
+          <h3>Hair &amp; Styling</h3>
+          <p>Cuts, colour, balayage and keratin, shaped around your face.</p>
+          <ul class="menu">
+            <li>Haircut &amp; Blow-dry <b>₹799</b></li>
+            <li>Global Colour <b>₹2,999</b></li>
+            <li>Balayage <b>₹4,500</b></li>
+          </ul>
+          <a href="#book" class="more">Book Now <i>→</i></a>
+          <span class="glare"></span>
+        </article>
+      </div>
+
+      <div class="svc rv" style="--i:1">
+        <article class="card tilt">
+          <div class="card-img">
+            <img src="assets/img/makeup.jpg" alt="Makeup" onerror="this.remove()">
+            <svg viewBox="0 0 64 64"><use href="#i-lipstick"/></svg>
+          </div>
+          <span class="num">02</span>
+          <h3>Makeup Artistry</h3>
+          <p>Party glam to full bridal, long-wear and camera ready.</p>
+          <ul class="menu">
+            <li>Party Makeup <b>₹2,499</b></li>
+            <li>HD Makeup <b>₹4,999</b></li>
+            <li>Bridal Glow <b>₹14,999</b></li>
+          </ul>
+          <a href="#book" class="more">Book Now <i>→</i></a>
+          <span class="glare"></span>
+        </article>
+      </div>
+
+      <div class="svc rv" style="--i:2">
+        <article class="card tilt">
+          <div class="card-img">
+            <img src="assets/img/skin.jpg" alt="Skin & Facials" onerror="this.remove()">
+            <svg viewBox="0 0 64 64"><use href="#i-mirror"/></svg>
+          </div>
+          <span class="num">03</span>
+          <h3>Skin &amp; Facials</h3>
+          <p>Glow facials, clean-ups and treatments for soft, lit-from-within skin.</p>
+          <ul class="menu">
+            <li>Clean-up <b>₹899</b></li>
+            <li>Hydra Glow Facial <b>₹2,499</b></li>
+            <li>Anti-Tan Therapy <b>₹1,799</b></li>
+          </ul>
+          <a href="#book" class="more">Book Now <i>→</i></a>
+          <span class="glare"></span>
+        </article>
+      </div>
+
+      <div class="svc rv" style="--i:3">
+        <article class="card tilt">
+          <div class="card-img">
+            <img src="assets/img/nails.jpg" alt="Nail Atelier" onerror="this.remove()">
+            <svg viewBox="0 0 64 64"><use href="#i-sparkle"/></svg>
+          </div>
+          <span class="num">04</span>
+          <h3>Nail Atelier</h3>
+          <p>Gel, nail art and spa manicures, tiny details that make a big difference.</p>
+          <ul class="menu">
+            <li>Gel Polish <b>₹699</b></li>
+            <li>Nail Extensions <b>₹1,999</b></li>
+            <li>Spa Mani-Pedi <b>₹1,499</b></li>
+          </ul>
+          <a href="#book" class="more">Book Now <i>→</i></a>
+          <span class="glare"></span>
+        </article>
+      </div>
+    </div>
+    <p class="note rv">* Demo prices. Actual pricing is shared at the time of booking.</p>
+  </section>
+
+  <div class="swipe" aria-hidden="true"><svg viewBox="0 0 1440 80"><defs><linearGradient id="lpa" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#f9a8c0"/><stop offset="1" stop-color="#d6456f"/></linearGradient></defs><path class="lp" stroke="url(#lpa)" pathLength="1" d="M-20 44 C 160 6, 320 78, 520 40 S 880 6, 1060 42 S 1320 70, 1460 34"/><path class="lh" pathLength="1" transform="translate(0,-4)" d="M-20 44 C 160 6, 320 78, 520 40 S 880 6, 1060 42 S 1320 70, 1460 34"/></svg></div>
+
+  <!-- STEP 3 : Find Your Look quiz -->
+  <section class="looks" id="looks">
+    <div class="lk-blob"></div>
+    <div class="lk-wrap">
+      <div class="lk-text">
+        <p class="eyebrow rv">Made just for you</p>
+        <h2 class="rv">Find Your <em>Look</em></h2>
+        <p class="sub rv">Not sure what to book? Answer 3 quick questions and our atelier will style a look around you.</p>
+        <p class="meta rv">✦ 3 questions &nbsp;·&nbsp; ✦ 20 seconds &nbsp;·&nbsp; ✦ No signup</p>
+      </div>
+
+      <div class="lk-card rv" id="quiz" style="--i:1">
+        <div class="q-top">
+          <span id="q-count">Question 1 of 3</span>
+          <div class="q-bar"><i id="q-fill"></i></div>
+        </div>
+
+        <div class="q-stage">
+          <div class="q-step active">
+            <h3>What’s the occasion?</h3>
+            <div class="opts">
+              <button data-v="everyday">✦ Everyday glow</button>
+              <button data-v="party">✦ Party night</button>
+              <button data-v="wedding">✦ Wedding / Engagement</button>
+              <button data-v="selfcare">✦ Self-care day</button>
+            </div>
+          </div>
+
+          <div class="q-step">
+            <h3>Pick your vibe</h3>
+            <div class="opts">
+              <button data-v="soft">✦ Soft &amp; Natural</button>
+              <button data-v="bold">✦ Bold &amp; Glam</button>
+              <button data-v="classic">✦ Classic &amp; Elegant</button>
+              <button data-v="playful">✦ Trendy &amp; Playful</button>
+            </div>
+          </div>
+
+          <div class="q-step">
+            <h3>What should we focus on?</h3>
+            <div class="opts">
+              <button data-v="hair">✦ My hair</button>
+              <button data-v="makeup">✦ My makeup</button>
+              <button data-v="skin">✦ My skin</button>
+              <button data-v="all">✦ Full makeover</button>
+            </div>
+          </div>
+
+          <div class="q-result">
+            <p class="r-eyebrow">Your look is</p>
+            <h3 id="r-name"></h3>
+            <p id="r-desc"></p>
+            <div class="chips" id="r-chips"></div>
+            <p class="r-focus" id="r-focus"></p>
+            <div class="r-cta">
+              <a href="#book" class="pill"><span>Book This Look</span></a>
+              <button type="button" id="retake">↺ Retake quiz</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="swipe" aria-hidden="true"><svg viewBox="0 0 1440 80"><defs><linearGradient id="lpb" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#f07ba0"/><stop offset="1" stop-color="#ffb3cb"/></linearGradient></defs><path class="lp" stroke="url(#lpb)" pathLength="1" d="M-20 44 C 160 6, 320 78, 520 40 S 880 6, 1060 42 S 1320 70, 1460 34"/><path class="lh" pathLength="1" transform="translate(0,-4)" d="M-20 44 C 160 6, 320 78, 520 40 S 880 6, 1060 42 S 1320 70, 1460 34"/></svg></div>
+
+  <!-- STEP 4 : Booking -->
+  <section class="booking" id="book">
+    <div class="bk-wrap">
+      <div class="bk-info">
+        <p class="eyebrow rv">Reserve your chair</p>
+        <h2 class="rv">Book Your <em>Moment</em></h2>
+        <p class="sub rv">Pick a service, choose a day and a time, and we’ll have everything ready when you walk in.</p>
+        <ul class="bk-list rv">
+          <li><b>Open daily</b><span>10:00 AM to 8:00 PM</span></li>
+          <li><b>Find us</b><span>ADAÉ Atelier, Thane, Maharashtra</span></li>
+          <li><b>Call us</b><span>+91 98765 43210</span></li>
+        </ul>
+      </div>
+
+      <div class="bk-card rv" id="bkCard" style="--i:1">
+        <div class="bk-form" id="bkForm">
+          <div class="bk-block">
+            <h4><i>01</i> Choose a service</h4>
+            <div class="bk-chips" id="bkServices">
+              <button type="button">Hair &amp; Styling</button>
+              <button type="button">Makeup Artistry</button>
+              <button type="button">Skin &amp; Facials</button>
+              <button type="button">Nail Atelier</button>
+            </div>
+          </div>
+
+          <div class="bk-block">
+            <h4><i>02</i> Pick a date</h4>
+            <div class="bk-dates" id="bkDates"></div>
+          </div>
+
+          <div class="bk-block">
+            <h4><i>03</i> Select a time</h4>
+            <div class="bk-slots" id="bkSlots"></div>
+          </div>
+
+          <div class="bk-block">
+            <h4><i>04</i> Your details</h4>
+            <div class="bk-fields">
+              <input type="text" id="bkName" placeholder="Your name" autocomplete="off">
+              <input type="tel" id="bkPhone" placeholder="Phone number" maxlength="10" inputmode="numeric" autocomplete="off">
+            </div>
+          </div>
+
+          <p class="bk-summary" id="bkSummary">Select a service, date and time to continue.</p>
+          <button type="button" class="pill bk-confirm" id="bkConfirm" disabled><span>Confirm Booking</span></button>
+        </div>
+
+        <div class="bk-success" id="bkSuccess">
+          <div class="tick">✓</div>
+          <h3>You’re all set, <span id="sName"></span>!</h3>
+          <p id="sDetail"></p>
+          <p class="demo">This is a demo, so no real booking was made.</p>
+          <button type="button" id="bkAgain">Book another</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="foot">
+    <div class="foot-top">
+      <div class="foot-brand">
+        <a class="foot-logo" href="index.html">ADA<em>É</em></a>
+        <p class="fs">The Beauty Atelier</p>
+        <p>Where every strand, shade and glow is crafted like art.</p>
+      </div>
+      <div><h5>Explore</h5><a href="index.html#services">Services</a><a href="index.html#looks">Find Your Look</a><a href="artists.html">Artists</a><a href="gallery.html">Gallery</a><a href="contact.html">Contact</a></div>
+      <div><h5>Visit</h5><span>ADAÉ Atelier</span><span>Thane, Maharashtra</span><span>10 AM to 8 PM, daily</span></div>
+      <div><h5>Follow</h5><a href="#">Instagram</a><a href="#">Pinterest</a><a href="#">WhatsApp</a></div>
+    </div>
+    <div class="foot-big">ADAÉ</div>
+    <p class="foot-bot">© 2026 ADAÉ, The Beauty Atelier &nbsp;·&nbsp; Demo website</p>
+  </footer>
+
+  <!-- SVG icon sprite -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <g id="i-scissors" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="18" cy="48" r="8"/><circle cx="46" cy="48" r="8"/><path d="M23 42 46 6M41 42 18 6"/></g>
+      <g id="i-perfume" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><rect x="14" y="26" width="36" height="32" rx="8"/><path d="M26 26v-8h12v8M28 18v-8h8v8"/><path d="M22 40h20" /></g>
+      <g id="i-lipstick" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><rect x="20" y="38" width="24" height="20" rx="3"/><path d="M24 38V24h16v14M24 24l8-14 8 14"/></g>
+      <g id="i-comb" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><rect x="6" y="14" width="52" height="14" rx="4"/><path d="M12 28v22M20 28v22M28 28v22M36 28v22M44 28v22M52 28v22"/></g>
+      <g id="i-brush" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="32" cy="22" rx="15" ry="18"/><path d="M28 40h8l-1 20h-6z"/><g fill="currentColor" stroke="none"><circle cx="26" cy="15" r="1.2"/><circle cx="32" cy="15" r="1.2"/><circle cx="38" cy="15" r="1.2"/><circle cx="26" cy="22" r="1.2"/><circle cx="32" cy="22" r="1.2"/><circle cx="38" cy="22" r="1.2"/><circle cx="26" cy="29" r="1.2"/><circle cx="32" cy="29" r="1.2"/><circle cx="38" cy="29" r="1.2"/></g></g>
+      <g id="i-polish" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="25" y="4" width="14" height="20" rx="3"/><path d="M28 24v6M36 24v6"/><rect x="14" y="30" width="36" height="28" rx="10"/><path d="M22 38v12"/></g>
+      <g id="i-sparkle" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M32 6c2 14 6 18 20 20-14 2-18 6-20 20-2-14-6-18-20-20 14-2 18-6 20-20z"/><path d="M50 44c1 5 2 6 7 7-5 1-6 2-7 7-1-5-2-6-7-7 5-1 6-2 7-7z"/></g>
+      <g id="i-mirror" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><ellipse cx="32" cy="24" rx="16" ry="20"/><path d="M32 44v16M24 60h16"/></g>
+    </defs>
+  </svg>
+
+  <script src="js/config.js?v=5"></script>
+  <script src="js/site.js?v=5"></script>
+  <script src="js/main.js?v=5"></script>
+</body>
+</html>
